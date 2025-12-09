@@ -1,0 +1,15 @@
+<img [src]="photo()" [alt]="des()" width="100%">
+<div class="btn-container">
+    <button class="btn-left" (click)="add()">add</button>
+    @if(compteur()>0){
+    <button class="btn-center" (click)="reset()">reset</button>
+
+    }
+    <button class="btn-right" (click)="diminuer()">diminuer</button>
+</div>
+<div class="containerbox">
+    @if (compteur()==10) {
+        <p [ngStyle]="{'color':'red','font-weight':'bold','text-aligh':'center', 'margin-bottom':'-10%'}">limite maximale</p>
+    }
+    <h1>{{ compteur() }}</h1>
+</div>

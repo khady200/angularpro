@@ -1,0 +1,22 @@
+button{
+    background-color: green;
+    color: aliceblue;
+    border-radius: 26px;
+    padding: 5px;
+    border: none;
+    cursor: pointer;
+}
+.card{
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    border-radius: 5px;
+    width: 18rem;
+}
+.card img{
+    border-radius: 5px 5px 0 0;
+    width: 100%;
+
+}
+.card p, .card h1{
+    font-weight: bold;
+    text-align: center;
+}
